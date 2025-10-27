@@ -1,0 +1,23 @@
+{
+  "name": "crypto-news-bot",
+  "version": "1.0.0",
+  "description": "Monitors crypto news and posts to Telegram.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "crypto",
+    "telegram",
+    "automation",
+    "rss"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "node-telegram-bot-api": "^0.64.0",
+    "rss-parser": "^3.13.0"
+  }
+}
