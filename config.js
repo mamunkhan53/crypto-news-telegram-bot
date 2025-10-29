@@ -1,5 +1,5 @@
 // Load environment variables from .env file
-require('dotenv').config();
+require("dotenv").config();
 
 module.exports = {
   // Telegram Bot Configuration
@@ -12,21 +12,33 @@ module.exports = {
   // Add or remove any RSS feed URL here.
   rssFeeds: [
     {
-      name: 'CoinDesk',
-      url: 'https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml',
+      name: "CoinDesk",
+      url: "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
     },
     {
-      name: 'CryptoNews.com',
-      url: 'https://cryptonews.com/news/feed/',
+      name: "CryptoNews.com",
+      url: "https://cryptonews.com/news/feed/",
     },
     {
-      name: 'CoinTelegaph.com',
-      url: 'https://cointelegraph.com/rss-feeds',
+      name: "CryptoSlate.com",
+      url: "https://cryptoslate.com/feed/",
     },
-    // {
-    //   name: 'Watcher.Guru (via RSS.app)',
-    //   url: 'YOUR_RSS_APP_GENERATED_URL_FOR_WATCHER_GURU_HERE'
-    // },
+    {
+      name: "Decrypt.co",
+      url: "https://decrypt.co/feed",
+    },
+    {
+      name: "BeInCrypto.com",
+      url: "https://beincrypto.com/bitcoin-news/feed/",
+    },
+    {
+      name: "NewsBTC.com",
+      url: "https://www.newsbtc.com/feed",
+    },
+    {
+      name: "Watcher.Guru (Telegram Channel)",
+      url: "https://rss.app/feeds/esGsKlwnZNkfGVit.xml",
+    },
     // {
     //   name: 'Crypto.com (if you find a feed)',
     //   url: 'FEED_URL_HERE'
@@ -45,8 +57,8 @@ module.exports = {
 
   // How often to check for new articles (in milliseconds)
   // 30 minutes = 30 * 60 * 1000
-  checkIntervalMs: 30 * 60 * 1000, // 30 minutes
+  checkIntervalMs: 5 * 60 * 1000, // 5 minutes
 
   // --- Database Configuration ---
-  dbFilePath: './db.json',
+  dbFilePath: "./db.json",
 };
